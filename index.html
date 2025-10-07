@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pyscee — Pendidikan Keamanan Siber Etis</title>
+  <meta name="description" content="Pyscee — sumber edukasi keamanan siber etis: konsep, latihan aman, dan jalur pembelajaran untuk pemula hingga menengah." />
+  <style>
+    :root{--bg:#f6f7f9;--card:#ffffff;--accent:#12355b;--muted:#6b7280;--accent-2:#0b66a3}
+    *{box-sizing:border-box}
+    body{font-family: Georgia, 'Times New Roman', serif; background:var(--bg); color:#111; margin:0; line-height:1.6}
+    .container{max-width:980px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+    .logo{width:72px;height:72px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:8px 0 0;color:var(--muted)}
+    nav{margin-top:12px}
+    nav a{margin-right:12px;color:var(--accent);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:20px}
+    .card{background:var(--card);padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .muted{color:var(--muted);font-size:14px}
+    .topics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    ul.clean{padding-left:1rem}
+    .path{display:flex;flex-direction:column;gap:12px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:20px;background:#eef6ff;color:var(--accent-2);font-weight:600;font-size:13px}
+    footer{margin-top:28px;color:var(--muted);font-size:14px}
+    @media(max-width:880px){.hero{grid-template-columns:1fr}.topics{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">PYC</div>
+      <div>
+        <h1>Pyscee</h1>
+        <p class="lead">Platform edukasi keamanan siber etis — konsep dasar, praktik aman, dan jalur pembelajaran untuk pemula.</p>
+        <nav>
+          <a href="#about">Tentang</a>
+          <a href="#curriculum">Kurikulum</a>
+          <a href="#resources">Sumber</a>
+          <a href="#contact">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2 id="about">Tentang Pyscee</h2>
+        <p class="muted">Pyscee dirancang untuk mengajarkan prinsip-prinsip keamanan siber secara etis. Topik disusun akademis: definisi, teori, contoh sejarah, serta praktik aman yang tidak menimbulkan bahaya. <strong>Kami menolak penggunaan ilmu untuk merugikan pihak lain.</strong></p>
+        <div style="margin-top:14px">
+          <span class="pill">Etika & Legal</span>
+          <span class="pill" style="margin-left:8px">Lab Aman</span>
+        </div>
+        <h3 style="margin-top:18px">Siapa cocok?</h3>
+        <ul class="clean">
+          <li>Siswa/mahasiswa yang tertarik keamanan jaringan</li>
+          <li>Pengembang web yang ingin menulis kode lebih aman</li>
+          <li>Pemula yang ingin jalur belajar jelas tanpa konten berbahaya</li>
+        </ul>
+      </div>
+
+      <aside class="card">
+        <h3>Ringkasan Cepat</h3>
+        <p class="muted">Topik utama yang dibahas:</p>
+        <div class="topics" style="margin-top:8px">
+          <div><strong>➡ Kriptografi</strong><p class="muted">Konsep kunci, hash, tanda tangan digital (tanpa resep serangan).</p></div>
+          <div><strong>➡ Jaringan & Protokol</strong><p class="muted">Model OSI, TCP/IP, cara memproteksi layanan.</p></div>
+          <div><strong>➡ Keamanan Web</strong><p class="muted">OWASP Top 10, sanitasi input, otentikasi kuat.</p></div>
+          <div><strong>➡ Praktik & Tools</strong><p class="muted">Penggunaan alat untuk pengujian terkontrol seperti CTF dan lab VM yang aman.</p></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="curriculum" style="margin-top:18px">
+      <h2>Kurikulum Awal (Jalur Pembelajaran)</h2>
+      <div class="path">
+        <div><h4>1. Dasar — 4 minggu</h4><p class="muted">Pengantar keamanan siber, dasar jaringan, dasar kriptografi.</p></div>
+        <div><h4>2. Web & Aplikasi — 5 minggu</h4><p class="muted">Belajar kerentanan umum dan bagaimana mencegahnya (OWASP Top 10) dengan contoh perbaikan.</p></div>
+        <div><h4>3. Praktek Aman & Lab — 6 minggu</h4><p class="muted">Latihan di lingkungan terisolasi: platform CTF, lab VM intentionally vulnerable — <em>hanya dalam sandbox</em>.</p></div>
+        <div><h4>4. Etika & Karir</h4><p class="muted">Hukum, perizinan, sertifikasi (mis. CompTIA Security+), dan jalur karir.</p></div>
+      </div>
+    </section>
+
+    <section class="card" id="resources" style="margin-top:18px">
+      <h2>Sumber & Referensi</h2>
+      <p class="muted">Beberapa sumber yang direkomendasikan untuk pembelajaran (semuanya berfokus pada pembelajaran etis):</p>
+      <ul class="clean">
+        <li>OWASP Foundation — dokumentasi tentang keamanan aplikasi web</li>
+        <li>TryHackMe / Hack The Box — latihan CTF dan lab aman (pakai akun dan lakukan di lingkungan terkontrol)</li>
+        <li>Cryptography I (MOOC) — pengantar teori kriptografi</li>
+        <li>RFCs & Buku Jaringan (oleh Forouzan / Kurose) untuk konsep jaringan</li>
+      </ul>
+      <h4 style="margin-top:12px">Catatan Keamanan</h4>
+      <p class="muted">Hindari instruksi yang bersifat eksploitasi praktis terhadap sistem nyata. Fokus pada pencegahan, pemahaman protokol, dan latihan di lingkungan yang disengaja untuk pembelajaran.</p>
+    </section>
+
+    <section class="card" id="contact" style="margin-top:18px">
+      <h2>Kontak & Penggunaan</h2>
+      <p class="muted">Proyek contoh ini untuk tujuan edukasi. Ingin menambahkan materi, quiz interaktif, atau halaman blog? Hubungi: <em>pyscee@example.id</em> (placeholder).</p>
+      <h4 style="margin-top:12px">Cara pakai file ini</h4>
+      <ol class="clean">
+        <li>Download file <code>index.html</code> dari repositori.</li>
+        <li>Buka di browser atau upload ke GitHub Pages / Netlify.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <div class="card" style="padding:12px;background:transparent;box-shadow:none">
+        <small>© Pyscee — Edu Cybersecurity (contoh). Materi bersifat edukatif dan mempromosikan praktik etis. Jangan gunakan ilmu ini untuk tindakan ilegal.</small>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
